@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">PokemonTest</string>
+    <string name="search_placeholder">Поиск</string>
+    <string name="sort">Сортировка</string>
+    <string name="filter">Фильтр по типу</string>
+    <string name="sort_by_number">НОМЕР</string>
+    <string name="sort_by_name">ИМЯ</string>
+    <string name="sort_by_hp">HP</string>
+    <string name="sort_by_attack">АТАКА</string>
+    <string name="sort_by_defence">ЗАЩИТА</string>
+    <string name="apply_btn_text">Применить фильтры</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <string name="pok_unit_id">ID: %1$d</string>
+    <string name="pok_unit_name">Имя: %1$s</string>
+    <string name="pok_unit_hp">HP: %1$d</string>
+    <string name="pok_unit_attack">Атака: %1$d</string>
+    <string name="pok_unit_defence">Защита: %1$d</string>
+    <string name="pok_unit_type">Тип: %1$s</string>
+    <string name="loading_progress">Синхронизировано %1$d из %2$d</string>
+    <string name="no_internet_warning">Нет интернета</string>
+    <string name="server_error">Ошибка сервера. Повторите попытку позже</string>
+</resources>
